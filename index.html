@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistem Manajemen PT UGIN</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><div class="logo">US</div><div><b>PT UGIN</b><small>Sistem Manajemen Usaha</small></div></div>
+  <button data-go="dashboard" class="on">📊 Dashboard</button>
+  <button data-go="transaksi">💰 Transaksi Masuk/Keluar</button>
+  <button data-go="stok">📦 Stok Barang</button>
+  <button data-go="karyawan">👥 Karyawan</button>
+  <button data-go="gaji">🧾 Penggajian</button>
+  <button data-go="medsos">📱 Media Sosial</button>
+  <button data-go="pembukuan">📒 Pembukuan</button>
+  <div class="mode" id="mode"></div>
+</aside>
+
+<main>
+  <header class="top">
+    <div><h1 id="judul">Dashboard</h1><p>PD. Ugin Sugianto · Perdagangan material bangunan, kayu &amp; furnitur</p></div>
+    <span id="tgl"></span>
+  </header>
+
+  <section id="dashboard" class="on">
+    <div class="grid" id="stats"></div>
+    <div class="two">
+      <div class="card"><h3>⚠️ Stok Menipis</h3><div class="wrap" id="lowstok"></div></div>
+      <div class="card"><h3>🕒 Transaksi Terakhir</h3><div class="wrap" id="lastTrx"></div></div>
+    </div>
+  </section>
+
+  <section id="transaksi"></section>
+  <section id="stok"></section>
+  <section id="karyawan"></section>
+  <section id="gaji"></section>
+  <section id="medsos"></section>
+
+  <section id="pembukuan">
+    <div class="grid" id="lr"></div>
+    <div class="card">
+      <div class="row"><h3>Buku Kas</h3><button class="btn alt" id="csv">⬇ Ekspor CSV</button></div>
+      <div class="wrap" id="bukuKas"></div>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg"><form method="dialog" id="frm"></form></dialog>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/features/transaksi.js"></script>
+<script src="js/features/stok.js"></script>
+<script src="js/features/karyawan.js"></script>
+<script src="js/features/gaji.js"></script>
+<script src="js/features/medsos.js"></script>
+<script src="js/features/pembukuan.js"></script>
+<script src="js/features/dashboard.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
